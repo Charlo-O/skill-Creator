@@ -1,0 +1,163 @@
+[
+  {
+    "name": "brainstorming",
+    "category": "agent-operating-system",
+    "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+    "extraFiles": []
+  },
+  {
+    "name": "dispatching-parallel-agents",
+    "category": "agent-operating-system",
+    "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+    "extraFiles": []
+  },
+  {
+    "name": "executing-plans",
+    "category": "agent-operating-system",
+    "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+    "extraFiles": []
+  },
+  {
+    "name": "find-skills",
+    "category": "skill-authoring-and-discovery",
+    "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+    "extraFiles": [
+      ".clawhub/origin.json",
+      "_meta.json"
+    ]
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "category": "agent-operating-system",
+    "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup",
+    "extraFiles": []
+  },
+  {
+    "name": "gemini-brain-search",
+    "category": "research-and-report-generation",
+    "description": "Use Gemini CLI as an extended reasoning + research engine for brainstorming, summarization, rewrite, long-context analysis, and web-backed answer drafting. Trigger when the user asks to “用 gemini 查”, “让 gemini 想想”, do deep synthesis, or generate options with evidence and confidence notes.",
+    "extraFiles": [
+      "references/prompt-recipes.md"
+    ]
+  },
+  {
+    "name": "gemini-soft-healing-palette-index",
+    "category": "research-and-report-generation",
+    "description": "Use when building a color-trend index entry that needs Gemini-backed research, signal validation, and auto-generated narrative plus visualization specs for the Soft Healing Palette case.",
+    "extraFiles": []
+  },
+  {
+    "name": "modelscope-image-generation",
+    "category": "specialized-tools",
+    "description": "Use when generating images via ModelScope OpenAI-compatible async API endpoint /v1/images/generations, especially when an OpenClaw agent needs a direct CLI command workflow.",
+    "extraFiles": [
+      "gen_image.py"
+    ]
+  },
+  {
+    "name": "receiving-code-review",
+    "category": "quality-and-verification",
+    "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+    "extraFiles": []
+  },
+  {
+    "name": "requesting-code-review",
+    "category": "quality-and-verification",
+    "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+    "extraFiles": [
+      "code-reviewer.md"
+    ]
+  },
+  {
+    "name": "scrapling",
+    "category": "specialized-tools",
+    "description": "Build and debug Python web scraping tasks with the Scrapling framework. Use when the user asks to scrape websites, extract structured data from HTML, handle JavaScript-rendered pages, bypass common anti-bot friction, or scale from one-page extraction to multi-page crawling with Scrapling fetchers/spiders.",
+    "extraFiles": [
+      "references/quick-reference.md"
+    ]
+  },
+  {
+    "name": "soft-healing-end-to-end-report",
+    "category": "research-and-report-generation",
+    "description": "Use when a user needs a complete Soft Healing Palette workflow from Gemini research and raw JSON output to HTML rendering and JPG delivery in chat.",
+    "extraFiles": []
+  },
+  {
+    "name": "subagent-driven-development",
+    "category": "agent-operating-system",
+    "description": "Use when executing implementation plans with independent tasks in the current session",
+    "extraFiles": [
+      "code-quality-reviewer-prompt.md",
+      "implementer-prompt.md",
+      "spec-reviewer-prompt.md"
+    ]
+  },
+  {
+    "name": "systematic-debugging",
+    "category": "quality-and-verification",
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+    "extraFiles": [
+      "CREATION-LOG.md",
+      "condition-based-waiting-example.ts",
+      "condition-based-waiting.md",
+      "defense-in-depth.md",
+      "find-polluter.sh",
+      "root-cause-tracing.md",
+      "test-academic.md",
+      "test-pressure-1.md",
+      "test-pressure-2.md",
+      "test-pressure-3.md"
+    ]
+  },
+  {
+    "name": "test-driven-development",
+    "category": "quality-and-verification",
+    "description": "Use when implementing any feature or bugfix, before writing implementation code",
+    "extraFiles": [
+      "testing-anti-patterns.md"
+    ]
+  },
+  {
+    "name": "trend-report-generator",
+    "category": "research-and-report-generation",
+    "description": "Use when the user asks for a trend/industry report that must be researched only via Gemini CLI and delivered as a final professional PDF.",
+    "extraFiles": []
+  },
+  {
+    "name": "using-git-worktrees",
+    "category": "agent-operating-system",
+    "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification",
+    "extraFiles": []
+  },
+  {
+    "name": "using-superpowers",
+    "category": "agent-operating-system",
+    "description": "Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions",
+    "extraFiles": []
+  },
+  {
+    "name": "verification-before-completion",
+    "category": "quality-and-verification",
+    "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+    "extraFiles": []
+  },
+  {
+    "name": "writing-plans",
+    "category": "agent-operating-system",
+    "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+    "extraFiles": []
+  },
+  {
+    "name": "writing-skills",
+    "category": "skill-authoring-and-discovery",
+    "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+    "extraFiles": [
+      "anthropic-best-practices.md",
+      "examples/CLAUDE_MD_TESTING.md",
+      "graphviz-conventions.dot",
+      "persuasion-principles.md",
+      "render-graphs.js",
+      "testing-skills-with-subagents.md"
+    ]
+  }
+]
